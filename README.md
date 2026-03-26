@@ -1,8 +1,8 @@
 # Linux Backup & Recovery Automation Project
 COMP3066 – Unix System Administration | openSUSE Linux
-# Project Overview
+<h2>Project Overview</h2>
 This project demonstrates practical Linux system administration skills by implementing multiple backup and recovery methods in an openSUSE Linux environment. The work includes creating full and incremental backups, imaging drives, synchronizing user data, automating backup tasks with cron, and customizing the GRUB bootloader. Each task simulates real-world system maintenance and disaster recovery procedures.
-# Key Skills Demonstrated
+<h2>Key Skills Demonstrated</h2>
 • Linux CLI proficiency (openSUSE)
 • File system management
 • Full & incremental TAR backups
@@ -12,12 +12,14 @@ This project demonstrates practical Linux system administration skills by implem
 • GRUB2 menu configuration
 • Working as root, filesystem navigation
 • Troubleshooting and recovery operations
-# Detailed Breakdown of Tasks
-# Task 1 — TAR Backups (Full & Incremental)
-Part 1 — Full Backup & Restore:
+<h2>Detailed Breakdown of Tasks</h2>
+
+<h3>Task 1 - TAR Backups (Full & Incremental)</h3>
+
+Part 1 - Full Backup & Restore:
 - Created a compressed archive of htdocs using tar.
 - Deleted and restored the directory to validate backup integrity.
- <img width="900" height="223" alt="image" src="https://github.com/user-attachments/assets/6fe5cb0d-6ddd-40c9-a0a2-c78a44eb9b22" />
+<img width="900" height="223" alt="image" src="https://github.com/user-attachments/assets/6fe5cb0d-6ddd-40c9-a0a2-c78a44eb9b22"/>
 
 Part 2 — Incremental Backup:
 - Performed full and incremental TAR backups using snapshot files.
@@ -26,13 +28,13 @@ Part 2 — Incremental Backup:
 <img width="900" height="212" alt="image" src="https://github.com/user-attachments/assets/1de25656-68d7-43eb-8b86-e4bc86f96978" />
 
  
-# Task 2 — Drive Imaging with dd
+<h3>Task 2 — Drive Imaging with dd</h3>
 - Inspected system block devices using lsblk.
 - Created a disk image using dd from the mounted ISO.
 - Mounted the image with loopback and extracted PDF documentation.
  <img width="900" height="551" alt="image" src="https://github.com/user-attachments/assets/85e98ec3-0440-408d-8e62-32a7e6bc0b2c" />
 
-# Task 3 — rsync Backups
+<h3>Task 3 — rsync Backups</h3>
 Local Backup:
 - Synced /home/geeko to /tmp/rsync_test.
 - Added new files and verified incremental sync behavior.
@@ -43,13 +45,15 @@ Remote Backup:
 <img width="900" height="350" alt="image" src="https://github.com/user-attachments/assets/7aad7fdb-9997-4be1-8076-8aa39e203ed5" />
 
  
-# Task 4 — Automated Cron Backup
+<h3>Task 4 — Automated Cron Backup</h3>
+
 - Created backup script in /usr/local/bin.
 - Scheduled automated execution with crontab.
 - Verified backup job execution in /tmp/rsync_test.
  <img width="900" height="282" alt="image" src="https://github.com/user-attachments/assets/2d854a73-64d6-4495-9651-6df80203f49e" />
 
-# Task 5 — GRUB Bootloader Configuration
+<h3>Task 5 — GRUB Bootloader Configuration</h3>
+
 - Added a custom GRUB2 menu entry to boot into console mode (runlevel 3).
 - Rebuilt GRUB configuration and tested boot.
 - Confirmed system boots into console and GUI can be started with startx.
@@ -57,5 +61,5 @@ Remote Backup:
 <img width="900" height="257" alt="image" src="https://github.com/user-attachments/assets/7cb9f710-203e-4def-8eac-0c39ac271c87" />
 
  
-# Outcome
+<h2>Outcome</h2>
 This project strengthened practical Linux system administration experience through real-world scenarios involving backup, recovery, automation, and GRUB configuration. It demonstrates readiness for system support and junior administration responsibilities.
